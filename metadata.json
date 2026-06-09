@@ -1,0 +1,6 @@
+{
+  "name": "Flashcard Quiz",
+  "description": "A clean and modern flashcard studying app that lets users customize their deck by adding, editing, and deleting cards, tracking progress with a sleek, polished interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
